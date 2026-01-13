@@ -61,3 +61,17 @@ The code is organized **topic-wise** for easy navigation and revision:
    Navigate to any topic folder
    Open and run Java files to understand implementations
    Use it for revision before interviews
+
+
+   📈 Status
+
+✅ Actively practiced
+✅ Placement-focused
+✅ Topic-wise structured
+🔄 Continuously improving
+
+
+👤 Author
+
+Gourav Kumar
+Java | Spring Boot | DSA | Backend Development
